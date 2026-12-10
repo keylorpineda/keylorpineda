@@ -19,7 +19,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-activity-dark.svg"><img src="assets/label-activity-light.svg" alt="Activity" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-calendar-dark.svg?v=202612100342"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-calendar-light.svg?v=202612100342" alt="Contribution calendar for the last year, updated every day" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-calendar-dark.svg?v=202612100343"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-calendar-light.svg?v=202612100343" alt="Contribution calendar for the last year, updated every day" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-colophon-dark.svg"><img src="assets/label-colophon-light.svg" alt="Colophon" width="100%"></picture>
 
