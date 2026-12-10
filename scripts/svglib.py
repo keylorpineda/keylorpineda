@@ -17,15 +17,16 @@ ICONS = json.loads((Path(__file__).parent / "icons.json").read_text())
 # `accent_big` is a brighter one for display-size text, and `fill` is the brand amber for
 # filled shapes, with `on_fill` as the ink that sits on it.
 THEMES = {
+    # The press-proof palette: paper and ink, with magenta as the one colour that carries data.
     "dark": dict(
-        card="#0E0E10", card2="#18181B", border="#2A2A2E", text="#F4F3EE",
-        muted="#A5A5A0", faint="#6B6B68", cell="#1D1D20", accent="#FFC93C",
-        fill="#FFC93C", on_fill="#1A1505", accent_big="#FFC93C",
+        card="#0E0F12", card2="#16181D", border="#26282E", text="#F2F0EA",
+        muted="#A3A39C", faint="#6E6D68", cell="#1C1E24", accent="#FF3FA4",
+        fill="#E6007E", on_fill="#FFFFFF", accent_big="#FF3FA4",
     ),
     "light": dict(
-        card="#F7F6F1", card2="#ECEBE5", border="#DAD8D0", text="#121212",
-        muted="#55554F", faint="#8A8A84", cell="#E4E3DC", accent="#946600",
-        fill="#FFC93C", on_fill="#1A1505", accent_big="#CF8E00",
+        card="#FAF9F6", card2="#F3F1EC", border="#E2DFD7", text="#111111",
+        muted="#5C5A55", faint="#8C8A84", cell="#ECEAE4", accent="#C2006A",
+        fill="#E6007E", on_fill="#FFFFFF", accent_big="#E6007E",
     ),
 }
 
@@ -79,6 +80,12 @@ F = {
     "medium": Font("Inter-Medium.otf"),
     "semibold": Font("Inter-SemiBold.otf"),
     "display": Font("BricolageGrotesque-Bold.ttf"),
+    # The press-proof design: Syne for the display, Plus Jakarta Sans for reading.
+    # Keys start with different letters because glyph ids are cached by the first two.
+    "syne": Font("Syne-ExtraBold.ttf"),
+    "plain": Font("PlusJakartaSans-Regular.ttf"),
+    "mid": Font("PlusJakartaSans-Medium.ttf"),
+    "heavy": Font("PlusJakartaSans-Bold.ttf"),
 }
 
 

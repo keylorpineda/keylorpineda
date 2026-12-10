@@ -22,7 +22,7 @@ jobs:
       - name: Rebuild README and static cards
         run: |
           pip install --quiet fonttools uharfbuzz
-          python scripts/build.py
+          python scripts/press.py
 
       - name: Commit if anything changed
         run: |
