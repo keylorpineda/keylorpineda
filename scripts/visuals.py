@@ -199,3 +199,115 @@ def v_doomsday(th, accent, x, y, w, h):
     return "".join(b), style
 
 
+
+
+def v_sgrh(th, accent, x, y, w, h):
+    """SGRH's attendance kiosk: a face is found and checked, then the person picks the punch and it is saved."""
+    b = []
+    kx, kw = x + 36, w - 72
+    ky, kh = y + 52, h - 82
+    b.append(f'<rect x="{kx}" y="{ky}" width="{kw}" height="{kh}" rx="16" fill="{th["card"]}" stroke="{th["border"]}"/>')
+    b.append(text("Kiosk  ·  Main branch", 12, kx + 18, ky + 28, th["muted"], "medium"))
+    b.append(text("07:58", 12, kx + kw - 18, ky + 28, th["text"], "semibold", "end"))
+    # camera view with the face outline and a scanning ring
+    cx, cy, r = kx + kw / 2, ky + 106, 48
+    b.append(f'<circle cx="{cx}" cy="{cy}" r="{r + 14}" fill="{th["card2"]}" stroke="{th["border"]}"/>')
+    b.append(f'<g fill="none" stroke="{th["muted"]}" stroke-width="2.4" stroke-linecap="round">'
+             f'<ellipse cx="{cx}" cy="{cy - 6}" rx="21" ry="26"/>'
+             f'<path d="M{cx - 36} {cy + 44}c5-18 18-24 36-24s31 6 36 24"/></g>')
+    b.append(f'<circle class="ring" cx="{cx}" cy="{cy}" r="{r + 14}" fill="none" stroke="{accent}" stroke-width="3" '
+             f'stroke-dasharray="{2 * 3.1416 * (r + 14):.1f}" stroke-linecap="round" transform="rotate(-90 {cx} {cy})"/>')
+    b.append(f'<g class="ok"><circle cx="{cx + 44}" cy="{cy + 40}" r="14" fill="{accent}"/>'
+             f'<path d="M{cx + 37} {cy + 40}l5 5 9-10" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>')
+    # the person chooses the punch: recognising a face never clocks in by itself
+    by = ky + kh - 70
+    labels = ("Clock in", "Break", "Lunch", "Clock out")
+    bw = (kw - 36 - 3 * 10) / 4
+    for i, lab in enumerate(labels):
+        bx = kx + 18 + i * (bw + 10)
+        cls = ' class="pick"' if i == 0 else ""
+        b.append(f'<rect{cls} x="{fmt(bx)}" y="{by}" width="{fmt(bw)}" height="40" rx="10" fill="{th["card2"]}" stroke="{th["border"]}"/>')
+        b.append(text(lab, 12, bx + bw / 2, by + 25, th["text"], "medium", "middle"))
+    b.append(f'<g class="saved"><rect x="{kx + 18}" y="{by - 40}" width="{kw - 36}" height="30" rx="9" fill="{th["card2"]}" stroke="{th["border"]}"/>'
+             f'<circle cx="{kx + 36}" cy="{by - 25}" r="4.5" fill="{accent}"/>')
+    b.append(text("Saved once, even if the network retries", 12, kx + 50, by - 20.5, th["text"], "medium") + "</g>")
+    style = (
+        ".ring{animation:ring 6s ease-in-out infinite}"
+        f"@keyframes ring{{0%{{stroke-dashoffset:{2 * 3.1416 * (r + 14):.1f}}}35%,100%{{stroke-dashoffset:0}}}}"
+        ".ok{transform-box:fill-box;transform-origin:center;animation:ok 6s cubic-bezier(.3,1.6,.5,1) infinite}"
+        "@keyframes ok{0%,36%{transform:scale(0)}44%,96%{transform:scale(1)}100%{transform:scale(0)}}"
+        f".pick{{animation:pick 6s ease-out infinite}}@keyframes pick{{0%,52%,96%,100%{{fill:{th['card2']}}}58%,92%{{fill:{accent};fill-opacity:.35}}}}"
+        ".saved{animation:saved 6s ease-out infinite}"
+        "@keyframes saved{0%,60%{opacity:0;transform:translateY(8px)}68%,94%{opacity:1;transform:none}100%{opacity:0}}"
+    )
+    return "".join(b), style
+
+
+def v_colonquest(th, accent, x, y, w, h):
+    """ColonQuest: a month on the minimum wage. An offer looks cheap until you ask for the total cost."""
+    b = []
+    px, pw = x + 30, w - 60
+    py = y + 52
+    # the wallet: the month's budget in colones, drawn down by the offer
+    b.append(f'<rect x="{px}" y="{py}" width="{pw}" height="74" rx="14" fill="{th["card"]}" stroke="{th["border"]}"/>')
+    b.append(f'<circle cx="{px + 34}" cy="{py + 37}" r="18" fill="#E3A857"/>')
+    b.append(text("₡", 19, px + 34, py + 44, "#7A4A0E", "semibold", "middle"))
+    b.append(text("Month 1  ·  minimum wage", 12, px + 64, py + 30, th["muted"], "medium"))
+    b.append(text("₡ 365 000", 19, px + 64, py + 55, th["text"], "semibold"))
+    b.append(f'<rect x="{px + pw - 132}" y="{py + 32}" width="112" height="8" rx="4" fill="{th["border"]}"/>')
+    b.append(f'<rect class="budget" x="{px + pw - 132}" y="{py + 32}" width="112" height="8" rx="4" fill="{accent}"/>')
+    # the seller's message
+    sy = py + 94
+    b.append(f'<rect x="{px}" y="{sy}" width="{pw - 70}" height="66" rx="14" fill="{th["card2"]}" stroke="{th["border"]}"/>')
+    b.append(text("Seller", 11.5, px + 16, sy + 22, th["faint"], "semibold"))
+    b.append(text("New phone, only ₡ 15 000 a month!", 14, px + 16, sy + 46, th["text"], "medium"))
+    # the question that protects you, and the answer the engine computes
+    qy = sy + 82
+    b.append(f'<g class="ask"><rect x="{px + 90}" y="{qy}" width="{pw - 90}" height="40" rx="12" fill="{accent}"/>')
+    b.append(text("What is the total cost?", 14, px + pw - 16, qy + 25.5, "#FFFFFF", "semibold", "end") + "</g>")
+    ay = qy + 56
+    b.append(f'<g class="total"><rect x="{px}" y="{ay}" width="{pw - 70}" height="58" rx="14" fill="{th["card"]}" stroke="{th["border"]}"/>')
+    b.append(text("24 payments, with insurance", 12, px + 16, ay + 22, th["muted"], "medium"))
+    b.append(text("₡ 408 000  ·  rate 37 %", 15, px + 16, ay + 44, "#E5534B", "semibold") + "</g>")
+    style = (
+        ".budget{transform-box:fill-box;transform-origin:0 50%;animation:budget 6s cubic-bezier(.22,1,.36,1) infinite}"
+        "@keyframes budget{0%,20%{transform:scaleX(1)}34%,92%{transform:scaleX(.58)}100%{transform:scaleX(1)}}"
+        ".ask{animation:ask 6s ease-out infinite}@keyframes ask{0%,34%{opacity:0;transform:translateY(8px)}42%,94%{opacity:1;transform:none}100%{opacity:0}}"
+        ".total{animation:total 6s ease-out infinite}@keyframes total{0%,52%{opacity:0;transform:translateY(8px)}62%,94%{opacity:1;transform:none}100%{opacity:0}}"
+    )
+    return "".join(b), style
+
+
+def v_superbrunca(th, accent, x, y, w, h):
+    """Super Brunca: every change on the primary database travels to the standby on a second computer."""
+    b = []
+    cy = y + h / 2 - 20
+
+    def cylinder(cx, label, sub, col):
+        rw, ch = 62, 150
+        top = cy - ch / 2
+        g = [f'<path d="M{cx - rw} {top}v{ch}a{rw} 18 0 0 0 {2 * rw} 0v-{ch}" fill="{col}"/>',
+             f'<ellipse cx="{cx}" cy="{top}" rx="{rw}" ry="18" fill="{col}" stroke="#FFFFFF" stroke-opacity=".35"/>']
+        for k in (1, 2):
+            g.append(f'<path d="M{cx - rw} {top + k * 50}a{rw} 18 0 0 0 {2 * rw} 0" fill="none" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2"/>')
+        g.append(f'<circle cx="{cx + 34}" cy="{top + 30}" r="5" fill="#FFFFFF"/>')
+        g.append(text(label, 14, cx, top + ch + 46, th["text"], "semibold", "middle"))
+        g.append(text(sub, 11.5, cx, top + ch + 64, th["muted"], "medium", "middle"))
+        return "".join(g)
+
+    lx, rx = x + 118, x + w - 118
+    b.append(cylinder(lx, "CADENA", "PRIMARY", "#B83A26"))
+    b.append(cylinder(rx, "CADENA_STBY", "STANDBY", "#2E6F6F"))
+    # the redo stream between the two computers, with changes travelling along it
+    ly = cy - 10
+    b.append(f'<path d="M{lx + 74} {ly}H{rx - 74}" stroke="{th["border"]}" stroke-width="2" stroke-dasharray="6 6"/>')
+    for i in range(3):
+        b.append(f'<rect class="redo" style="animation-delay:{i * 0.8:.1f}s" x="{lx + 70}" y="{ly - 7}" width="22" height="14" rx="4" fill="#E3A857"/>')
+    b.append(text("redo  ·  port 1521", 12, (lx + rx) / 2, ly - 22, th["muted"], "medium", "middle"))
+    b.append(text("real-time apply", 12, (lx + rx) / 2, ly + 30, th["text"], "semibold", "middle"))
+    dist = (rx - 74) - (lx + 70) - 22
+    style = (
+        ".redo{animation:redo 2.4s linear infinite;opacity:0}"
+        f"@keyframes redo{{0%{{transform:translateX(0);opacity:0}}10%,85%{{opacity:1}}100%{{transform:translateX({dist:.0f}px);opacity:0}}}}"
+    )
+    return "".join(b), style

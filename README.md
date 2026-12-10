@@ -9,7 +9,9 @@
 
 I'm Keylor, a software developer from Costa Rica. I like building complete products: the database, the API, the interface, and the tests and CI that keep everything working.
 
-Right now most of my time goes into **HealthyCropping**, an Android app that recognizes coffee, cacao and banana diseases from a photo without an internet connection. Before that I built **Booth**, a catalog and ordering tool for small shops that sell through WhatsApp, and a **RAG engine** that answers questions using only the documents you give it.
+Lately I built the attendance module of **SGRH**, an HR system my team made for a real client, with a kiosk that recognizes people by face, and released **ColonQuest**, a personal-finance simulator for the Meta Global AI Developer Hackathon. Most of my time now goes into **HealthyCropping**, an Android app that recognizes coffee, cacao and banana diseases from a photo without an internet connection.
+
+Before that I built **Booth**, a catalog and ordering tool for small shops that sell through WhatsApp, a **RAG engine** that answers questions using only the documents you give it, and **Super Brunca**, an Oracle database that keeps running when a server goes down.
 
 Outside of the code I'm studying cloud and security, which is where the certifications below come from.
 
@@ -18,6 +20,47 @@ Everything here, with live captures of each project, is at **[keylorpineda.dev](
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" alt="At a glance" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-2-dark.svg"><img src="assets/section-2-light.svg" alt="Selected work" width="100%"></picture>
+
+<a href="https://github.com/2834kendall/Celulares_Alex_Frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sgrh-dark.svg"><img src="assets/project-sgrh-light.svg" alt="SGRH: An HR system for a real client. I built attendance and its face-recognition kiosk." width="100%"></picture></a>
+
+A team of four built this multi-company HR platform for Celulares Alex and Infinity CR with Scrum: employee records and contracts, scheduling, absences, twice-monthly payroll, recruitment, evaluations and dashboards, with access scoped by company, branch, role and permission through Supabase Row Level Security. My part is attendance: a kiosk that identifies people by face, lets them choose the punch, and saves it once even when the network retries.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/nextdotjs-dark.svg"><img src="assets/chips/nextdotjs-light.svg" alt="Next.js" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/react-dark.svg"><img src="assets/chips/react-light.svg" alt="React" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/typescript-dark.svg"><img src="assets/chips/typescript-light.svg" alt="TypeScript" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/tailwindcss-dark.svg"><img src="assets/chips/tailwindcss-light.svg" alt="Tailwind CSS" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/supabase-dark.svg"><img src="assets/chips/supabase-light.svg" alt="Supabase" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/postgresql-dark.svg"><img src="assets/chips/postgresql-light.svg" alt="PostgreSQL" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/zod-dark.svg"><img src="assets/chips/zod-light.svg" alt="Zod" height="36"></picture>
+</p>
+
+<p>
+<a href="https://github.com/2834kendall/Celulares_Alex_Frontend"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-source-dark.svg"><img src="assets/btn-source-light.svg" alt="Source code" height="46"></picture></a>
+</p>
+
+<br>
+
+<a href="https://github.com/keylorpineda/ColonQuest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-colonquest-dark.svg"><img src="assets/project-colonquest-light.svg" alt="ColonQuest: Three months on Costa Rica's minimum wage, while people try to sell you things." width="100%"></picture></a>
+
+Built for the Meta Global AI Developer Hackathon 2026. You live on the real minimum wage and meet the traps people really meet: installments with hidden costs, the minimum payment, the street lender and the pyramid. The AI tells the story and voices the sellers; a C# engine in Unity keeps every colón, so no amount ever comes from a model. A FastAPI backend validates every answer and caps the daily cost, about $0.06 a run.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/unity-dark.svg"><img src="assets/chips/unity-light.svg" alt="Unity" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/dotnet-dark.svg"><img src="assets/chips/dotnet-light.svg" alt="C#" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/python-dark.svg"><img src="assets/chips/python-light.svg" alt="Python" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/fastapi-dark.svg"><img src="assets/chips/fastapi-light.svg" alt="FastAPI" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/pydantic-dark.svg"><img src="assets/chips/pydantic-light.svg" alt="Pydantic" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/meta-dark.svg"><img src="assets/chips/meta-light.svg" alt="Meta AI" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/sqlite-dark.svg"><img src="assets/chips/sqlite-light.svg" alt="SQLite" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/postgresql-dark.svg"><img src="assets/chips/postgresql-light.svg" alt="PostgreSQL" height="36"></picture>
+</p>
+
+<p>
+<a href="https://github.com/keylorpineda/ColonQuest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-source-dark.svg"><img src="assets/btn-source-light.svg" alt="Source code" height="46"></picture></a>
+</p>
+
+<br>
 
 <a href="https://github.com/keylorpineda/healthycropping"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-healthycropping-dark.svg"><img src="assets/project-healthycropping-light.svg" alt="HealthyCropping: Crop disease detection that works in the field, with no signal." width="100%"></picture></a>
 
@@ -95,6 +138,22 @@ Upload PDFs and notes, ask in English or Spanish, and get answers that cite the 
 
 <br>
 
+<a href="https://github.com/keylorpineda/SuperBruncaBD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-superbrunca-dark.svg"><img src="assets/project-superbrunca-light.svg" alt="Super Brunca: A supermarket database that keeps selling when a server goes down." width="100%"></picture></a>
+
+Oracle Database 21c for a supermarket chain, with the business rules inside the database: PL/SQL packages, 21 triggers and 11 scheduled jobs. A Data Guard standby on a second computer applies every change in real time; in the failover test it took over without losing the last sale. Daily RMAN backups, AES-256 for keys, and 3.76 million national registry records loaded with no rejects.
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/oracle-dark.svg"><img src="assets/chips/oracle-light.svg" alt="Oracle Cloud" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/sql-dark.svg"><img src="assets/chips/sql-light.svg" alt="SQL" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/docker-dark.svg"><img src="assets/chips/docker-light.svg" alt="Docker" height="36"></picture>
+</p>
+
+<p>
+<a href="https://github.com/keylorpineda/SuperBruncaBD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-source-dark.svg"><img src="assets/btn-source-light.svg" alt="Source code" height="46"></picture></a>
+</p>
+
+<br>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-3-dark.svg"><img src="assets/section-3-light.svg" alt="Certifications" width="100%"></picture>
 
 <a href="https://www.linkedin.com/in/keylor-pineda/details/certifications/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-oci-architect-dark.svg"><img src="assets/cert-oci-architect-light.svg" alt="Oracle Cloud Infrastructure Certified Architect Associate" width="100%"></picture></a>
@@ -109,21 +168,21 @@ Upload PDFs and notes, ask in English or Spanish, and get answers that cite the 
 
 Pulled from the GitHub API and refreshed every day.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-stats-dark.svg?v=202612092048"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-stats-light.svg?v=202612092048" alt="Contribution totals and streaks" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-stats-dark.svg?v=202612100332"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-stats-light.svg?v=202612100332" alt="Contribution totals and streaks" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-calendar-dark.svg?v=202612092048"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-calendar-light.svg?v=202612092048" alt="Contribution calendar for the last year" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-calendar-dark.svg?v=202612100332"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-calendar-light.svg?v=202612100332" alt="Contribution calendar for the last year" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-months-dark.svg?v=202612092048"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-months-light.svg?v=202612092048" alt="Contributions per month over the last year" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-months-dark.svg?v=202612100332"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-months-light.svg?v=202612100332" alt="Contributions per month over the last year" width="100%"></picture>
 
 <details>
 <summary><b>More activity: breakdown, most active repositories and languages</b></summary>
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-breakdown-dark.svg?v=202612092048"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-breakdown-light.svg?v=202612092048" alt="Commits, pull requests, reviews and issues in the last 12 months" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-breakdown-dark.svg?v=202612100332"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-breakdown-light.svg?v=202612100332" alt="Commits, pull requests, reviews and issues in the last 12 months" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-repos-dark.svg?v=202612092048"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-repos-light.svg?v=202612092048" alt="My most active repositories in the last 12 months" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-repos-dark.svg?v=202612100332"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-repos-light.svg?v=202612100332" alt="My most active repositories in the last 12 months" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-languages-dark.svg?v=202612092048"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-languages-light.svg?v=202612092048" alt="Top languages across public repositories" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-languages-dark.svg?v=202612100332"><img src="https://raw.githubusercontent.com/keylorpineda/keylorpineda/output/activity-languages-light.svg?v=202612100332" alt="Top languages across public repositories" width="100%"></picture>
 
 </details>
 
@@ -139,12 +198,14 @@ Pulled from the GitHub API and refreshed every day.
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/javascript-dark.svg"><img src="assets/chips/javascript-light.svg" alt="JavaScript" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/python-dark.svg"><img src="assets/chips/python-light.svg" alt="Python" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/java-dark.svg"><img src="assets/chips/java-light.svg" alt="Java" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/dotnet-dark.svg"><img src="assets/chips/dotnet-light.svg" alt="C#" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/gnubash-dark.svg"><img src="assets/chips/gnubash-light.svg" alt="Bash" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/sql-dark.svg"><img src="assets/chips/sql-light.svg" alt="SQL" height="36"></picture>
 
 **Frontend & mobile**
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/react-dark.svg"><img src="assets/chips/react-light.svg" alt="React" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/nextdotjs-dark.svg"><img src="assets/chips/nextdotjs-light.svg" alt="Next.js" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/reactnative-dark.svg"><img src="assets/chips/reactnative-light.svg" alt="React Native" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/expo-dark.svg"><img src="assets/chips/expo-light.svg" alt="Expo" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/angular-dark.svg"><img src="assets/chips/angular-light.svg" alt="Angular" height="36"></picture>
@@ -152,6 +213,7 @@ Pulled from the GitHub API and refreshed every day.
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/tailwindcss-dark.svg"><img src="assets/chips/tailwindcss-light.svg" alt="Tailwind CSS" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/reactquery-dark.svg"><img src="assets/chips/reactquery-light.svg" alt="TanStack Query" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/zod-dark.svg"><img src="assets/chips/zod-light.svg" alt="Zod" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/unity-dark.svg"><img src="assets/chips/unity-light.svg" alt="Unity" height="36"></picture>
 
 **Backend**
 
@@ -179,6 +241,8 @@ Pulled from the GitHub API and refreshed every day.
 **Databases**
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/postgresql-dark.svg"><img src="assets/chips/postgresql-light.svg" alt="PostgreSQL" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/oracle-dark.svg"><img src="assets/chips/oracle-light.svg" alt="Oracle Cloud" height="36"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/supabase-dark.svg"><img src="assets/chips/supabase-light.svg" alt="Supabase" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/mariadb-dark.svg"><img src="assets/chips/mariadb-light.svg" alt="MariaDB" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/sqlite-dark.svg"><img src="assets/chips/sqlite-light.svg" alt="SQLite" height="36"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/chips/neon-dark.svg"><img src="assets/chips/neon-light.svg" alt="Neon" height="36"></picture>

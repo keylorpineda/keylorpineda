@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from svglib import THEMES, fmt, icon, label_of, paragraph, rng, svg_doc, text, tw, wrap  # noqa: E402
-from visuals import v_booth, v_healthy, v_rag  # noqa: E402
+from visuals import v_booth, v_colonquest, v_healthy, v_rag, v_sgrh, v_superbrunca  # noqa: E402
 
 ROOT = Path(__file__).parent.parent
 ASSETS = ROOT / "assets"
@@ -343,7 +343,8 @@ def chip_svg(slug, theme, label=None):
 
 
 LABELS = {"java": "Java", "gnubash": "Bash", "nodedotjs": "Node.js", "reactquery": "TanStack Query",
-          "oracle": "Oracle Cloud", "aws": "AWS", "groq": "Groq", "meta": "Llama 3.3", "cohere": "Cohere Rerank"}
+          "oracle": "Oracle Cloud", "aws": "AWS", "groq": "Groq", "meta": "Meta AI", "cohere": "Cohere Rerank",
+          "dotnet": "C#", "nextdotjs": "Next.js", "unity": "Unity", "supabase": "Supabase"}
 USED_CHIPS = set()
 
 
@@ -357,6 +358,28 @@ def chips_md(slugs):
 
 # --------------------------------------------------------------------------- project banners
 PROJECTS = [
+    dict(
+        name="sgrh", accent="#1F8FA8", kicker="WEB APP  ·  HR SYSTEM", title="SGRH",
+        tagline="An HR system for a real client. I built attendance and its face-recognition kiosk.",
+        status="Team project  ·  real client", visual=v_sgrh, url="https://github.com/2834kendall/Celulares_Alex_Frontend",
+        desc="A team of four built this multi-company HR platform for Celulares Alex and Infinity CR with Scrum: employee "
+        "records and contracts, scheduling, absences, twice-monthly payroll, recruitment, evaluations and dashboards, with "
+        "access scoped by company, branch, role and permission through Supabase Row Level Security. My part is attendance: "
+        "a kiosk that identifies people by face, lets them choose the punch, and saves it once even when the network retries.",
+        tools=["nextdotjs", "react", "typescript", "tailwindcss", "supabase", "postgresql", "zod"],
+        buttons=[("source-sgrh", "Source code", "https://github.com/2834kendall/Celulares_Alex_Frontend")],
+    ),
+    dict(
+        name="colonquest", accent="#D99A2B", kicker="GAME  ·  FINANCE & AI", title="ColonQuest",
+        tagline="Three months on Costa Rica's minimum wage, while people try to sell you things.",
+        status="Released  ·  Meta AI Hackathon 2026", visual=v_colonquest, url=f"https://github.com/{USER}/ColonQuest",
+        desc="Built for the Meta Global AI Developer Hackathon 2026. You live on the real minimum wage and meet the traps people "
+        "really meet: installments with hidden costs, the minimum payment, the street lender and the pyramid. The AI tells the "
+        "story and voices the sellers; a C# engine in Unity keeps every colón, so no amount ever comes from a model. A FastAPI "
+        "backend validates every answer and caps the daily cost, about $0.06 a run.",
+        tools=["unity", "dotnet", "python", "fastapi", "pydantic", "meta", "sqlite", "postgresql"],
+        buttons=[("source-colonquest", "Source code", f"https://github.com/{USER}/ColonQuest")],
+    ),
     dict(
         name="healthycropping", accent="#3FA163", kicker="ANDROID  ·  ON-DEVICE ML", title="HealthyCropping",
         tagline="Crop disease detection that works in the field, with no signal.",
@@ -391,6 +414,17 @@ PROJECTS = [
         tools=["python", "fastapi", "postgresql", "sqlalchemy", "angular", "cohere", "groq", "docker", "pytest", "vercel", "render", "neon"],
         buttons=[("demo-rag", "Live demo", "https://research-engine-omega.vercel.app"),
                  ("source-rag", "Source code", f"https://github.com/{USER}/RAG-Research-Engine")],
+    ),
+    dict(
+        name="superbrunca", accent="#B83A26", kicker="DATABASE  ·  HIGH AVAILABILITY", title="Super Brunca",
+        tagline="A supermarket database that keeps selling when a server goes down.",
+        status="University project", visual=v_superbrunca, url=f"https://github.com/{USER}/SuperBruncaBD",
+        desc="Oracle Database 21c for a supermarket chain, with the business rules inside the database: PL/SQL packages, 21 "
+        "triggers and 11 scheduled jobs. A Data Guard standby on a second computer applies every change in real time; in the "
+        "failover test it took over without losing the last sale. Daily RMAN backups, AES-256 for keys, and 3.76 million "
+        "national registry records loaded with no rejects.",
+        tools=["oracle", "sql", "docker"],
+        buttons=[("source-superbrunca", "Source code", f"https://github.com/{USER}/SuperBruncaBD")],
     ),
 ]
 
@@ -471,7 +505,8 @@ def contact(theme):
 FACTS = [
     ("Based in", "Costa Rica"),
     ("Building", "HealthyCropping, offline crop disease detection"),
-    ("Work across", "Web, Android, APIs and machine learning"),
+    ("Recently", "ColonQuest for the Meta AI Hackathon, SGRH for a real client"),
+    ("Work across", "Web, Android, games, APIs, databases and ML"),
     ("Learning", "AWS, Databricks and cybersecurity"),
     ("Certified", "Oracle Cloud (x2), Google Cloud, AWS GenAI"),
 ]
@@ -579,11 +614,11 @@ def cert(c, theme):
 
 # --------------------------------------------------------------------------- toolbox
 TOOLBOX = [
-    ("Languages", ["typescript", "javascript", "python", "java", "gnubash", "sql"]),
-    ("Frontend & mobile", ["react", "reactnative", "expo", "angular", "vite", "tailwindcss", "reactquery", "zod"]),
+    ("Languages", ["typescript", "javascript", "python", "java", "dotnet", "gnubash", "sql"]),
+    ("Frontend & mobile", ["react", "nextdotjs", "reactnative", "expo", "angular", "vite", "tailwindcss", "reactquery", "zod", "unity"]),
     ("Backend", ["nestjs", "nodedotjs", "fastapi", "springboot", "graphql", "prisma", "typeorm", "sqlalchemy", "pydantic"]),
     ("Data & AI", ["tensorflow", "keras", "tflite", "numpy", "pandas", "scikitlearn", "googlegemini", "kaggle"]),
-    ("Databases", ["postgresql", "mariadb", "sqlite", "neon", "firebase"]),
+    ("Databases", ["postgresql", "oracle", "supabase", "mariadb", "sqlite", "neon", "firebase"]),
     ("Cloud & DevOps", ["oracle", "googlecloud", "aws", "docker", "githubactions", "vercel", "render", "cloudinary", "linux"]),
     ("Quality & workflow", ["jest", "vitest", "playwright", "pytest", "ruff", "uv", "pnpm", "git", "postman"]),
 ]
@@ -608,9 +643,14 @@ def readme():
     md.append("I'm Keylor, a software developer from Costa Rica. I like building complete products: the database, the API, "
               "the interface, and the tests and CI that keep everything working.")
     md.append("")
-    md.append("Right now most of my time goes into **HealthyCropping**, an Android app that recognizes coffee, cacao and banana diseases from "
-              "a photo without an internet connection. Before that I built **Booth**, a catalog and ordering tool for small "
-              "shops that sell through WhatsApp, and a **RAG engine** that answers questions using only the documents you give it.")
+    md.append("Lately I built the attendance module of **SGRH**, an HR system my team made for a real client, with a kiosk that "
+              "recognizes people by face, and released **ColonQuest**, a personal-finance simulator for the Meta Global AI Developer "
+              "Hackathon. Most of my time now goes into **HealthyCropping**, an Android app that recognizes coffee, cacao and banana "
+              "diseases from a photo without an internet connection.")
+    md.append("")
+    md.append("Before that I built **Booth**, a catalog and ordering tool for small shops that sell through WhatsApp, a **RAG engine** "
+              "that answers questions using only the documents you give it, and **Super Brunca**, an Oracle database that keeps "
+              "running when a server goes down.")
     md.append("")
     md.append("Outside of the code I'm studying cloud and security, which is where the certifications below come from.")
     md.append("")
